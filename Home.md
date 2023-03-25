@@ -34,6 +34,7 @@ Your can find the devices spec:
 |getMiotProps|params(`List`, specail params)|get a device spec propties|
 |setMiotProps|params(`List`, specail params)|set a device spec propties|
 |miotAction|params(specail params)|invoke a action|
+
 note: 
 * the getMiotProps specail params is like: `{"did(divice id)": "your device id", "siid(service instance ID)": 2, "piid(property instance ID)": 1}`
 * the setMiotPropsspecail params is like: `{"did(divice id)": "your device id", "siid(service instance ID)": 2, "piid(property instance ID)": 1 , "value(set the new value)": true}`
