@@ -36,9 +36,9 @@ Your can find the devices spec:
 |miotAction|params(specail params)|invoke a action|
 
 note: 
-* the getMiotProps specail params is like: `{"did(divice id)": "your device id", "siid(service instance ID)": 2, "piid(property instance ID)": 1}`
-* the setMiotPropsspecail params is like: `{"did(divice id)": "your device id", "siid(service instance ID)": 2, "piid(property instance ID)": 1 , "value(set the new value)": true}`
-* the miotAction specail params is like: `{"did(divice id)": "your device id", "siid(service instance ID)": 7, "aiid(action instance ID)": 1, in: [{"piid(in(piid))": 1}]}`
+* the getMiotProps specail params is like: `{"did(divice id)": "your device id", "siid(service instance id)": 2, "piid(property instance id)": 1}`
+* the setMiotProps specail params is like: `{"did(divice id)": "your device id", "siid(service instance id)": 2, "piid(property instance id)": 1 , "value(set the new value)": true}`
+* the miotAction specail params is like: `{"did(divice id)": "your device id", "siid(service instance id)": 7, "aiid(action instance id)": 1, in: [{"piid(in(piid))": 1}]}`
 
 Your can view the example config to set your device params to call the methods.
 
